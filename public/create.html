@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PJ-STREAM | Sign Up</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-container">
+        <form id="login" class="login-form" action="#" method="post" novalidate>
+            <h1>Create your PJ-STREAM account</h1>
+
+            <label class="field">
+                <span class="user2">Username</span>
+                <input type="text" name="username" required autocomplete="username">
+            </label>
+
+            <label class="field">
+                <span class="user2">Email</span>
+                <input type="email" name="email" required autocomplete="email">
+            </label>
+
+            <label class="field">
+                <span class="user2">Password</span>
+                <input type="password" name="password" id="password" required minlength="6" autocomplete="new-password">
+            </label>
+
+            <label class="field">
+                <span class="user2">Confirm Password</span>
+                <input type="password" id="confirmPassword" required autocomplete="new-password">
+            </label>
+
+            <button type="submit" class="btn" id="signup-button">Sign Up</button>
+
+            <p class="small">Already have an account? <a href="login.html" id="login-tag">Log in</a></p>
+        </form>
+    </div>
+
+    <script>
+    // Simple client-side validation: ensure passwords match before submission.
+    document.getElementById('signup-form').addEventListener('submit', function(e) {
+        const pass = document.getElementById('password').value;
+        const confirm = document.getElementById('confirmPassword').value;
+        if (pass !== confirm) {
+            e.preventDefault();
+            alert('Passwords do not match.');
+            return false;
+        }
+        // Placeholder: add real submission / fetch to backend here.
+    });
+    </script>
+</body>
+</html>

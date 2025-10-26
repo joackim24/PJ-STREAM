@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PJ-STREAM | Details</title> 
+    <link rel="stylesheet" href="home.css"> 
+</head>
+<body>
+    
+    <header class="navbar">
+        <div class="logo">PJ-STREAM</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="#">TV Shows</a>
+            <a href="#">Movies</a>
+            <a href="#">My List</a>
+        </nav>
+        <div class="user-controls">
+            <button class="search-btn">🔍</button>
+            <a href="#" class="profile-link">Profile</a>
+            <a href="login.html" class="logout-btn">Logout</a>
+        </div>
+    </header>
+
+    <main class="content-body" style="padding-top: 50px;">
+        
+        <section id="details-hero" class="details-hero-section">
+            <div class="details-content">
+                <h1 id="details-title" class="details-title">Loading Title...</h1>
+                <p id="details-tagline" class="details-tagline"></p>
+                
+                <div class="details-info">
+                    <span id="details-rating" class="info-rating">★ 0.0</span>
+                    <span id="details-runtime" class="info-item"></span>
+                    <span id="details-year" class="info-item"></span>
+                    <span id="details-genres" class="info-item"></span>
+                </div>
+                
+                <p id="details-overview" class="details-overview">Loading overview...</p>
+                
+                <div class="hero-actions">
+                    <button id="details-play-button" class="play-button">▶ Play</button> 
+                    <button class="info-button">➕ Add to List</button>
+                </div>
+            </div>
+        </section>
+        
+        <section class="content-row">
+            <h2>Top Cast</h2>
+            <div id="cast-list" class="content-list">
+                <p id="cast-loader">Loading cast details...</p>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="site-footer">
+        <p>&copy; 2025 PJ-STREAM. All rights reserved.</p>
+    </footer>
+
+    <div id="videoModal" class="video-modal">
+        <div class="video-modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="videoContainer" class="video-container"></div>
+        </div>
+    </div>
+    
+<script src="details.js"></script>
+</body>
+</html>

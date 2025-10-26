@@ -1,0 +1,143 @@
+:root {
+    --primary-red: #E50914; /* Netflix-like red */
+    --text-color: #f0f0f0; /* Light gray for most text */
+    --background-dark: rgba(0, 0, 0, 0.85); /* Semi-transparent dark panel background */
+    --font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body {
+    /* Existing background styles (perfect!) */
+    background-image: url('Watch-Free-Hero-2048x1152-1.jpg'); 
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat;
+    min-height: 100vh; 
+    margin: 0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.6); 
+    background-blend-mode: darken;
+    font-family: var(--font-family); /* Applied font to the whole body */
+}
+
+/* --- Login Form Container --- */
+.login-container {
+    background-color: var(--background-dark);
+    padding: 60px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 400px; /* Standard login form width */
+}
+
+h1 {
+    color: var(--primary-red);
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+/* --- Input Group & Labels --- */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    color: var(--text-color);
+    margin-bottom: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+input[type="text"], 
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.15); /* Slightly transparent input */
+    color: white;
+    font-size: 1.1rem;
+    box-sizing: border-box; /* Includes padding in the element's total width/height */
+}
+
+input[type="text"]:focus, 
+input[type="password"]:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--primary-red); /* Red outline when focused */
+}
+
+/* --- Buttons and Links --- */
+.login-button,#signup-button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-red);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: #F40F1E; /* Slightly brighter red on hover */
+}
+
+.forgot-password,.small {
+    display: block;
+    text-align: right;
+    color: var(--text-color);
+    font-size: 0.9rem;
+    text-decoration: none;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.forgot-password:hover,#login-tag {
+    color: var(--primary-red);
+}
+
+/* --- Sign-Up Link --- */
+.signup-link {
+    color: var(--text-color);
+    font-size: 1rem;
+    margin-top: 20px;
+}
+
+.signup-link a {
+    color: var(--primary-red);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 500px) {
+    .login-container {
+        padding: 40px 20px;
+        margin: 20px;
+    }
+}
+.signup-container{
+    background-color: var(--background-dark);
+    padding: 60px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 400px; /* Standard login form width */
+    text-align: center;
+}  
+#login-tag{
+    text-decoration:none;
+    font-size:26px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
